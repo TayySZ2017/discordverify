@@ -1,0 +1,13 @@
+{
+  "name": "discord-verify-bot",
+  "version": "1.0.0",
+  "description": "Einfacher Discord-Verifizierungsbot mit /verifyon und persistentem Button",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7"
+  }
+}
